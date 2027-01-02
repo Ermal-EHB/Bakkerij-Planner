@@ -2,7 +2,7 @@
 
 Een kleine browserapp voor een fictieve buurtbakkerij. Het team kan afhaalbestellingen plannen en beheren. De warme, compacte dagweergave is het sterke punt: bakkerijgegevens, bestelstatus en afhalingen staan samen op één scherm.
 
-**Online demo:** nog te publiceren.
+**Online demo:** https://ermal-ehb.github.io/Bakkerij-Planner/
 
 ## Starten
 
