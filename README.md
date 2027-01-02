@@ -36,7 +36,7 @@ npm run build
 
 ## Bronnen en licenties
 
-- DM Sans en Manrope via [Google Fonts](https://fonts.google.com/), SIL Open Font License 1.1: [licentietekst](https://openfontlicense.org/). De pagina heeft systeemfonts als fallback.
+- DM Sans en Fraunces via [Google Fonts](https://fonts.google.com/), SIL Open Font License 1.1: [licentietekst](https://openfontlicense.org/). De pagina heeft systeemfonts als fallback.
 - De illustratie van brood is met CSS gemaakt; geen externe afbeelding of afbeeldingbibliotheek.
 - Geen andere externe libraries voor de app-runtime. Vite wordt als ontwikkelhulpmiddel gebruikt.
 
