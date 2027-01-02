@@ -15,7 +15,6 @@ const toast = document.querySelector("#toast");
 let toastTimer;
 
 document.querySelector("#today-label").textContent = new Intl.DateTimeFormat("nl-BE", { weekday: "long", day: "numeric", month: "long" }).format(today);
-document.querySelector(".welcome-row .eyebrow").textContent = `${new Intl.DateTimeFormat("nl-BE", { weekday: "long" }).format(today).toUpperCase()} · BAKKERIJ IN ÉÉN OOGOPSLAG`;
 document.querySelector("#date-input").value = todayIso;
 
 function formatDate(isoDate) {
